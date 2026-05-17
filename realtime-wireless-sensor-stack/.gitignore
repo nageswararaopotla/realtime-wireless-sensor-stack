@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+results.csv
+
+# STM32CubeIDE
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+*.o
+
+# ESP-IDF
+esp32_firmware/build/
+esp32_firmware/sdkconfig.old
+esp32_firmware/managed_components/
+
+# OS
+.DS_Store
+Thumbs.db
